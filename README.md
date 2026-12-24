@@ -33,7 +33,7 @@ The script does not assume that every optional column exists. It checks for colu
 Python 3.9 or newer is recommended.
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/vivekkhamaru/HORECA-Zomato-EDA.git
 cd zomato-eda
 
 python -m venv .venv
